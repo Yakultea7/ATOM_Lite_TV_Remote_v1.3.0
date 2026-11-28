@@ -1,0 +1,41 @@
+ATOM Lite TV Remote 1.3.0 command spacing and compact sequences (2026-11-27)
+
+Final full ESP32 build: PASSED, exit status 0.
+Build completed: 2026-11-27 15:17:16.
+Final firmware edit: 2026-11-27 15:15:02.
+Final embedded UI edit: 2026-11-27 15:05:41.
+The fresh build completed after all firmware and UI edits.
+Host checks: ScheduleEngine 30333; ScheduleGuard 188; CommandEngine 128; clock/indicator 174; access 45.
+Production-function mocks: 126 checks using 39 extracted functions and actual FirmwareTypes.h.
+Synthetic Chrome checks: 82 each at 1280x1000 and 390x844.
+Per-plan spacing defaults to 2 seconds; explicit delays, including zero, replace it.
+AP hold is 3 seconds; successful 10-second recovery shows white for 3 seconds.
+Step editors are collapsed by default, with trial controls above the sequence.
+Both trial/AP actions retain inline confirmation even when native confirmation returns false.
+Settings schema: config2 version 3; runs2 version 2; access1 version 1.
+Legacy upgrade uses checked heap allocation rather than two large stack blobs.
+No physical upload or verification of the revised device actions was performed.
+
+Target hardware: Original M5Stack ATOM Lite / ESP32-PICO-D4
+Arduino CLI: 1.6.0 (commit 50a0e80da)
+Espressif Arduino ESP32 core: 3.3.13
+IRremoteESP8266: 2.9.0
+FQBN: esp32:esp32:m5stack_atom
+Partition: Huge APP (3MB No OTA/1MB SPIFFS)
+Flash: 4MB
+
+Equivalent build command after installing the pinned dependencies:
+arduino-cli compile --fqbn esp32:esp32:m5stack_atom --warnings all --jobs 4 TVRemote
+
+Final memory summary (normalized to English from localized CLI output):
+Sketch uses 1149396 bytes (36%) of program storage space. Maximum is 3145728 bytes.
+Global variables use 57604 bytes (17%) of dynamic memory, leaving 270076 bytes for local variables. Maximum is 327680 bytes.
+
+Compilation and linking completed with exit status 0.
+Final compiler output contains no warnings or errors.
+The final build ran on this Windows host using the official ESP32 toolchain.
+No physical board upload, IR receiver measurement, or Mac IDE upload was performed.
+Static RAM usage does not represent peak runtime heap usage.
+See TEST_REPORT.md for the scope of host tests and physical acceptance steps.
+Command spacing, AP closure and LED brightness/timing still require physical-device acceptance.
+The four-job limit avoids saturating this shared Windows host.
